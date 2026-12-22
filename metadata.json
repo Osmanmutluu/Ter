@@ -1,0 +1,6 @@
+{
+  "name": "Scorpion Yeraltı Görüntüleme & Jeofizik Analizörü",
+  "description": "Sentinel-2, Landsat ve Google Earth uydu entegrasyonlu, 50m derinlik kapasiteli 2D/3D/4D/5D Voxel ve Voxler jeofizik yeraltı görüntüleme, alan tarama ve Android APK derleme sistemi.",
+  "requestFramePermissions": ["geolocation", "accelerometer", "gyroscope", "magnetometer"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
